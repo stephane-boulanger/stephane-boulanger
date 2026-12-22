@@ -3,14 +3,14 @@
 **I build AI agents for CX teams, and measure them before anyone relies on them.**
 
 CX specialist turned AI builder, based in Paris. At Accor Digital (2024–2025) I helped design an
-automated insights newsletter. The project below rebuilds the idea from scratch, with invented data.
+automated insights newsletter. The project below rebuilds the idea from scratch, with fictional data.
 
 ## Start here
 
 ### [Guest Feedback Insights](https://github.com/stephane-boulanger/guest-feedback-insights)
 
 Claude sorts hotel reviews by theme and urgency. An agent then answers a manager's question with read-only tools, and
-code checks its figures, quotes and sources before the answer is shown. All data is invented.
+code checks its figures, quotes and sources before the answer is shown. All data is fictional.
 
 **39 of 39 urgent reviews found, against 21 for a keyword baseline. 11 of 12 agent questions pass every check.**
 
