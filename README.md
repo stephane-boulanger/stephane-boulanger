@@ -1,8 +1,8 @@
 # Stéphane Boulanger
 
-**I build AI agents for customer-experience teams with Claude Code, and measure them before anyone relies on them.**
+**I build AI agents for CX teams, and measure them before anyone relies on them.**
 
-Customer-experience specialist turned AI builder, based in Paris. At Accor Digital (2024–2025) I helped design an
+CX specialist turned AI builder, based in Paris. At Accor Digital (2024–2025) I helped design an
 automated insights newsletter. The project below rebuilds the idea from scratch, with invented data.
 
 ## Start here
@@ -30,8 +30,8 @@ code checks its figures, quotes and sources before the answer is shown. All data
 ## How I work
 
 - **Evals first.** The pass mark is committed before the code.
-- **Agents build, I decide.** On Guest Feedback Insights, Claude Code wrote the code, a second agent reviewed each
-  delivery on a fresh clone, and I set the scope, the rules and the budget.
+- **Agents build, I decide.** On Guest Feedback Insights, AI agents wrote the code, a second agent reviewed each
+  delivery, and I set the scope, the rules and the budget.
   [How it was built](https://github.com/stephane-boulanger/guest-feedback-insights/blob/main/docs/how-it-was-built.md)
 - **Code checks what code can check.** Doubtful cases go to a person.
 
