@@ -25,7 +25,7 @@ code checks its figures, quotes and sources before the answer is shown. All data
 | Project | What it is | Demo |
 |---|---|---|
 | [Medical Insurance Analysis](https://github.com/stephane-boulanger/medical-insurance-analysis) | Python pipeline, two models cross-validated against a simple baseline, and a dashboard. Started in a two-day team hackathon | [Open](https://medical-insurance-charges-explorer.streamlit.app) (if it is asleep, one click wakes it) |
-| [Grocery Delivery App](https://github.com/stephane-boulanger/grocery-delivery-app) | Storefront with search and a stock-aware cart, in React and strict TypeScript. A 2022 bootcamp exercise, finished in 2026 | [Open](https://stephane-boulanger.github.io/grocery-delivery-app/) |
+| [Grocery Delivery App](https://github.com/stephane-boulanger/grocery-delivery-app) | Storefront with search and a stock-aware cart, in React and strict TypeScript. Started in 2022 as a bootcamp exercise | [Open](https://stephane-boulanger.github.io/grocery-delivery-app/) |
 
 ## How I work
 
