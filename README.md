@@ -35,4 +35,6 @@ code checks its figures, quotes and sources before the answer is shown. All data
   [How it was built](https://github.com/stephane-boulanger/guest-feedback-insights/blob/main/docs/how-it-was-built.md)
 - **Code checks what code can check.** Doubtful cases go to a person.
 
+**Training:** Gen AI & Machine Learning bootcamp, PST&B / Developers Institute, 2025.
+
 [LinkedIn](https://www.linkedin.com/in/st%C3%A9phane-boulanger-a050b499)
