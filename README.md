@@ -3,7 +3,7 @@
 I started in CX in 2014: surveys at AXA Banque and SNCF Connect, customer comments at Verisure, an automated insights
 newsletter at Accor Digital (2024–2025). I learned to code on the way, and now I build with AI agents.
 
-These three projects answer questions that a CX team really asks. All their data is fictional.
+These four projects answer questions that a CX team really asks. The first three use fictional data, the last one real public data.
 
 ## 1. Is this survey ready to go out?
 
@@ -42,10 +42,23 @@ before the answer is shown. It rebuilds the idea behind the Accor newsletter fro
 
 `TypeScript` `Claude API` `MCP` `React` `Evals`
 
+## 4. The case is closed. Is the problem fixed?
+
+[![Closed is not fixed: 100 squares, 94 closed on time, and a question mark for the residents' answer](https://raw.githubusercontent.com/stephane-boulanger/closed-is-not-fixed/main/docs/share.png)](https://stephane-boulanger.github.io/closed-is-not-fixed/)
+
+**[Closed Is Not Fixed](https://github.com/stephane-boulanger/closed-is-not-fixed)** compares what a city closed with what
+25,104 residents answered. Then it tests who can predict an unhappy resident: a simple rule, machine learning, or AI that
+answers in the resident's place. It also makes a call list from your own file.
+
+**76% of the requests were closed on time, but residents say 31% were not fixed. The AI was right for 154 of 240 people, a simple
+rule for 193.** [Guess first, then see](https://stephane-boulanger.github.io/closed-is-not-fixed/)
+
+`Python` `scikit-learn` `Claude` `Real public data`
+
 ## How I work
 
 - **Evals first.** The rules of a test are written before it is scored, and each README gives the limits.
-- **Agents build, I decide.** AI agents wrote the code of these three projects. I set the scope, the rules and the budget.
+- **Agents build, I decide.** AI agents wrote the code of these four projects. I set the scope, the rules and the budget.
   [How one of them was built](https://github.com/stephane-boulanger/guest-feedback-insights/blob/main/docs/how-it-was-built.md)
 - **Code checks what code can check.** Doubtful cases go to a person.
 
