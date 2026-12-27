@@ -12,7 +12,7 @@ These four projects answer questions that a CX team really asks. The first three
 **[Survey Test Agent](https://github.com/stephane-boulanger/survey-test-agent)** takes a survey in a real browser and writes a
 failing test for each bug it finds. Code runs every test again before anyone reads the report.
 
-**It found the bug in all 19 surveys that have one, with no false alarm on the other 4.**
+**25 bugs planted, 25 found, no false alarm with Claude Sonnet 5.6.**
 [Find the bug before the agent does](https://stephane-boulanger.github.io/survey-test-agent/)
 
 `TypeScript` `Claude API` `Playwright` `Evals`
