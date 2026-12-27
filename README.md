@@ -1,9 +1,11 @@
 # I build AI agents for CX teams, and measure them before anyone relies on them
 
+<p>
 <picture>
   <source media="(max-width: 640px), (min-width: 768px) and (max-width: 1011px)" srcset="assets/line-mobile.svg">
   <img src="assets/line.svg" width="100%" alt="My line: CX since 2014, code since 2022, AI since 2023. The three lines join and lead to four projects.">
 </picture>
+</p>
 
 | What I do | Where you can see it |
 |---|---|
