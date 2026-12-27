@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1110" role="img" aria-label="CX since 2014, code since 2022, AI since 2023: three lines that join and lead to four projects" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>CX since 2014, code since 2022, AI since 2023: three lines that join and lead to four projects</title>
+<style>
+.draw{stroke-dasharray:var(--l);animation:draw 1s cubic-bezier(.45,.05,.35,1) both}
+.in{animation:in .5s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.3,1.6,.5,1) both}
+.train{offset-path:path("M110,52 H74 Q52,52 52,74 V754");offset-rotate:auto;opacity:0;animation:go 12s linear 6s 2}
+@keyframes draw{from{stroke-dashoffset:var(--l)}to{stroke-dashoffset:0}}
+@keyframes in{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes go{0%{offset-distance:0%;opacity:0}4%{opacity:1}62%{opacity:1}66%{offset-distance:100%;opacity:0}100%{offset-distance:100%;opacity:0}}
+@media (prefers-reduced-motion:reduce){.draw,.in,.pop,.train{animation:none}}
+</style>
+<rect width="720" height="1110" fill="#0B1026"/>
+<path d="M68,754 V1044 Q68,1066 90,1066 H112" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:380;animation-delay:4.699999999999999s;animation-duration:0.5s"/>
+<path d="M68,754 V974 Q68,996 90,996 H112" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:380;animation-delay:4.5s;animation-duration:0.5s"/>
+<path d="M68,754 V904 Q68,926 90,926 H112" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:380;animation-delay:4.3s;animation-duration:0.5s"/>
+<path d="M68,754 V834 Q68,856 90,856 H112" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:380;animation-delay:4.1s;animation-duration:0.5s"/>
+<text x="124" y="74" font-size="66" font-weight="800" fill="#FFC145" class="in" style="animation-delay:0s">CX since 2014</text>
+<path d="M110,52 H74 Q52,52 52,74 V754" fill="none" stroke="#FFC145" stroke-width="10" stroke-linecap="round" class="draw" style="--l:856;animation-delay:0s;animation-duration:4.0s"/>
+<text x="124" y="306" font-size="66" font-weight="800" fill="#5AA9FF" class="in" style="animation-delay:1.4s">Code since 2022</text>
+<path d="M110,284 H90 Q68,284 68,306 V754" fill="none" stroke="#5AA9FF" stroke-width="10" stroke-linecap="round" class="draw" style="--l:608;animation-delay:1.4s;animation-duration:2.6s"/>
+<text x="124" y="466" font-size="66" font-weight="800" fill="#FF6B8B" class="in" style="animation-delay:2.0s">AI since 2023</text>
+<path d="M110,444 H106 Q84,444 84,466 V754" fill="none" stroke="#FF6B8B" stroke-width="10" stroke-linecap="round" class="draw" style="--l:432;animation-delay:2.0s;animation-duration:2.0s"/>
+<rect x="38.0" y="116.0" width="28" height="28" rx="14.0" fill="#0B1026" stroke="#FFFFFF" stroke-width="5" class="pop" style="animation-delay:0.5s"/>
+<text x="124" y="140" font-size="32" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:0.5s">2014</text>
+<text x="212" y="140" font-size="32" font-weight="400" fill="#B9C2E0" class="in" style="animation-delay:0.5s">Customer surveys, AXA Banque</text>
+<rect x="38.0" y="182.0" width="28" height="28" rx="14.0" fill="#0B1026" stroke="#FFFFFF" stroke-width="5" class="pop" style="animation-delay:1.1s"/>
+<text x="124" y="206" font-size="32" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:1.1s">2019</text>
+<text x="212" y="206" font-size="32" font-weight="400" fill="#B9C2E0" class="in" style="animation-delay:1.1s">Surveys, SNCF Connect</text>
+<rect x="38.0" y="346.0" width="44" height="28" rx="14.0" fill="#0B1026" stroke="#FFFFFF" stroke-width="5" class="pop" style="animation-delay:1.9s"/>
+<text x="124" y="370" font-size="32" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:1.9s">2022</text>
+<text x="212" y="370" font-size="32" font-weight="400" fill="#B9C2E0" class="in" style="animation-delay:1.9s">First React apps</text>
+<rect x="38.0" y="506.0" width="60" height="28" rx="14.0" fill="#0B1026" stroke="#FFFFFF" stroke-width="5" class="pop" style="animation-delay:2.5s"/>
+<text x="124" y="530" font-size="32" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:2.5s">2023</text>
+<text x="212" y="530" font-size="32" font-weight="400" fill="#B9C2E0" class="in" style="animation-delay:2.5s">First project with an LLM</text>
+<rect x="38.0" y="572.0" width="60" height="28" rx="14.0" fill="#0B1026" stroke="#FFFFFF" stroke-width="5" class="pop" style="animation-delay:3.0s"/>
+<text x="124" y="596" font-size="32" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:3.0s">2024</text>
+<text x="212" y="596" font-size="32" font-weight="400" fill="#B9C2E0" class="in" style="animation-delay:3.0s">Automated insights, Accor</text>
+<rect x="38.0" y="638.0" width="60" height="28" rx="14.0" fill="#0B1026" stroke="#FFFFFF" stroke-width="5" class="pop" style="animation-delay:3.5s"/>
+<text x="124" y="662" font-size="32" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:3.5s">2025</text>
+<text x="212" y="662" font-size="32" font-weight="400" fill="#B9C2E0" class="in" style="animation-delay:3.5s">Gen AI bootcamp</text>
+<rect x="37.0" y="738.0" width="62" height="32" rx="16.0" fill="#0B1026" stroke="#FFFFFF" stroke-width="5" class="pop" style="animation-delay:4.0s"/>
+<text x="124" y="766" font-size="36" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.0s">Now</text>
+<circle cx="116" cy="856" r="14" fill="#FFD166" class="pop" style="animation-delay:4.449999999999999s"/>
+<text x="148" y="868" font-size="33" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.449999999999999s">Is this survey ready to send?</text>
+<circle cx="116" cy="926" r="14" fill="#FFA640" class="pop" style="animation-delay:4.6499999999999995s"/>
+<text x="148" y="938" font-size="33" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.6499999999999995s">300 messages. Who needs help?</text>
+<circle cx="116" cy="996" r="14" fill="#7DB4FF" class="pop" style="animation-delay:4.85s"/>
+<text x="148" y="1008" font-size="33" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.85s">Why are guests complaining?</text>
+<circle cx="116" cy="1066" r="14" fill="#FF8A66" class="pop" style="animation-delay:5.049999999999999s"/>
+<text x="148" y="1078" font-size="33" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:5.049999999999999s">The case is closed. Is it fixed?</text>
+<g class="train"><rect x="-17" y="-8" width="34" height="16" rx="6" fill="#FFFFFF"/><rect x="-10" y="-3.5" width="8" height="7" rx="2" fill="#0B1026"/><rect x="2" y="-3.5" width="8" height="7" rx="2" fill="#0B1026"/></g>
+</svg>

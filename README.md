@@ -1,9 +1,22 @@
 # I build AI agents for CX teams, and measure them before anyone relies on them
 
-I started in CX in 2014: surveys at AXA Banque and SNCF Connect, customer comments at Verisure, an automated insights
-newsletter at Accor Digital (2024–2025). I learned to code on the way, and now I build with AI agents.
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/line-mobile.svg">
+  <img src="assets/line.svg" width="100%" alt="My line: CX since 2014, code since 2022, AI since 2023. The three lines join and lead to four projects.">
+</picture>
 
-These four projects answer questions that a CX team really asks. The first three use fictional data, the last one real public data.
+Surveys at AXA Banque and SNCF Connect, customer comments at Verisure, an automated insights newsletter at Accor Digital
+(2024–2025). I learned to code on the way, and now I build AI agents for the questions a CX team really asks.
+
+| What I do | Where you can see it |
+|---|---|
+| **AI agents that use tools** | One drives a real browser and found 25 planted bugs out of 25. Another answers a hotel manager and shows its evidence. |
+| **Evals** | The pass mark comes before the score: 39 of 39 urgent reviews found, against 21 with keyword rules. |
+| **The right model for the job** | Claude found all 60 urgent messages. With 100 labelled examples, a free classifier found 56. |
+| **From idea to live demo** | Four demos you can play with, in TypeScript, React and Python, built with AI coding agents. |
+| **CX** | Four real questions: test the survey, read the urgent message, find the cause, call back the right person. |
+
+The first three projects use fictional data, the last one real public data.
 
 ## 1. Is this survey ready to go out?
 
@@ -22,7 +35,9 @@ failing test for each bug it finds. Code runs every test again before anyone rea
 [![Read this one first: a night train where the lit windows are people who need help](https://raw.githubusercontent.com/stephane-boulanger/read-this-one-first/main/docs/share.png)](https://stephane-boulanger.github.io/read-this-one-first/)
 
 **[Read This One First](https://github.com/stephane-boulanger/read-this-one-first)** asks the same Claude model two questions
-about the same messages. The first question comes from a personal project I started in 2023, while I was at SNCF Connect.
+about the same messages. The first question comes from
+[a personal project I started in March 2023](https://github.com/stephane-boulanger/read-this-one-first/tree/bad37174135d8150655786555f195bd402cbd46e),
+while I was at SNCF Connect.
 
 **In the first 60 messages, “How do they feel?” finds 33 of the 60 people who need help. “Who needs help now?” finds all 60.**
 [Press a button and watch the train](https://stephane-boulanger.github.io/read-this-one-first/)
@@ -64,13 +79,16 @@ rule for 193.** [Guess first, then see](https://stephane-boulanger.github.io/clo
 
 ## Also here
 
-- **[Medical Insurance Analysis](https://github.com/stephane-boulanger/medical-insurance-analysis)**: what drives the bill? A
-  Python pipeline, two models against a simple baseline, and a
+- **2022 · [Grocery Delivery App](https://github.com/stephane-boulanger/grocery-delivery-app)**: a shop whose cart follows the
+  stock, in React and strict TypeScript. Started the year of my coding bootcamp.
+  [Demo](https://stephane-boulanger.github.io/grocery-delivery-app/)
+- **2022 · [Todo React App](https://github.com/stephane-boulanger/todo-react-app)**: type
+  `Call the bank tomorrow !high #admin` and the task gets its date, its priority and its tag, with no AI and no server.
+  [Demo](https://stephane-boulanger.github.io/todo-react-app/)
+- **2025 · [Medical Insurance Analysis](https://github.com/stephane-boulanger/medical-insurance-analysis)**: what drives the
+  bill? A Python pipeline, two models against a simple baseline, and a
   [dashboard](https://medical-insurance-charges-explorer.streamlit.app) (if it is asleep, one click wakes it). Started in a
   two-day team hackathon.
-- **[Grocery Delivery App](https://github.com/stephane-boulanger/grocery-delivery-app)**: a shop whose cart follows the stock,
-  in React and strict TypeScript. Started in 2022, the year of my coding bootcamp.
-  [Demo](https://stephane-boulanger.github.io/grocery-delivery-app/)
 
 **Training:** full-stack development, Le Reacteur, 2022. Gen AI & Machine Learning, PST&B / Developers Institute, 2025.
 
