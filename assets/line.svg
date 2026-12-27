@@ -49,7 +49,7 @@
 <path d="M1010,344 C1080,344 1052,218 1112,218" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:200;animation-delay:4.1s;animation-duration:0.5s"/>
 <circle cx="1112" cy="218" r="12" fill="#FFD166" class="pop" style="animation-delay:4.449999999999999s"/>
 <text x="1136" y="213" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.449999999999999s">Is this survey</text>
-<text x="1136" y="239" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.449999999999999s">ready to send?</text>
+<text x="1136" y="239" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.449999999999999s">ready to go out?</text>
 <path d="M1010,344 C1080,344 1052,302 1112,302" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:200;animation-delay:4.3s;animation-duration:0.5s"/>
 <circle cx="1112" cy="302" r="12" fill="#FFA640" class="pop" style="animation-delay:4.6499999999999995s"/>
 <text x="1136" y="297" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.6499999999999995s">300 messages.</text>

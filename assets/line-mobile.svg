@@ -43,7 +43,7 @@
 <rect x="37.0" y="738.0" width="62" height="32" rx="16.0" fill="#0B1026" stroke="#FFFFFF" stroke-width="5" class="pop" style="animation-delay:4.0s"/>
 <text x="124" y="766" font-size="36" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.0s">Now</text>
 <circle cx="116" cy="856" r="14" fill="#FFD166" class="pop" style="animation-delay:4.449999999999999s"/>
-<text x="148" y="868" font-size="33" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.449999999999999s">Is this survey ready to send?</text>
+<text x="148" y="868" font-size="33" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.449999999999999s">Is this survey ready to go out?</text>
 <circle cx="116" cy="926" r="14" fill="#FFA640" class="pop" style="animation-delay:4.6499999999999995s"/>
 <text x="148" y="938" font-size="33" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.6499999999999995s">300 messages. Who needs help?</text>
 <circle cx="116" cy="996" r="14" fill="#7DB4FF" class="pop" style="animation-delay:4.85s"/>

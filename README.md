@@ -1,20 +1,17 @@
 # I build AI agents for CX teams, and measure them before anyone relies on them
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/line-mobile.svg">
+  <source media="(max-width: 640px), (min-width: 768px) and (max-width: 1011px)" srcset="assets/line-mobile.svg">
   <img src="assets/line.svg" width="100%" alt="My line: CX since 2014, code since 2022, AI since 2023. The three lines join and lead to four projects.">
 </picture>
 
-Surveys at AXA Banque and SNCF Connect, customer comments at Verisure, an automated insights newsletter at Accor Digital
-(2024–2025). I learned to code on the way, and now I build AI agents for the questions a CX team really asks.
-
 | What I do | Where you can see it |
 |---|---|
-| **AI agents that use tools** | One drives a real browser and found 25 planted bugs out of 25. Another answers a hotel manager and shows its evidence. |
-| **Evals** | The pass mark comes before the score: 39 of 39 urgent reviews found, against 21 with keyword rules. |
-| **The right model for the job** | Claude found all 60 urgent messages. With 100 labelled examples, a free classifier found 56. |
+| **AI agents** | One tests a survey in a real browser: 25 planted bugs, 25 found. Another answers a hotel manager, and code checks its evidence. |
+| **Evals** | I set the pass mark before the score: 39 of 39 urgent reviews found, against 21 with keyword rules. |
+| **Choosing the model** | Claude found all 60 urgent messages. With 100 labelled examples, a free classifier found 56. |
 | **From idea to live demo** | Four demos you can play with, in TypeScript, React and Python, built with AI coding agents. |
-| **CX** | Four real questions: test the survey, read the urgent message, find the cause, call back the right person. |
+| **CX** | Surveys at AXA Banque and SNCF Connect, SQL and Power BI dashboards at Verisure, a move to Qualtrics and an automated insights newsletter at Accor Digital (2024–2025). |
 
 The first three projects use fictional data, the last one real public data.
 
@@ -36,7 +33,7 @@ failing test for each bug it finds. Code runs every test again before anyone rea
 
 **[Read This One First](https://github.com/stephane-boulanger/read-this-one-first)** asks the same Claude model two questions
 about the same messages. The first question comes from
-[a personal project I started in March 2023](https://github.com/stephane-boulanger/read-this-one-first/tree/bad37174135d8150655786555f195bd402cbd46e),
+[a personal project I started in 2023](https://github.com/stephane-boulanger/read-this-one-first/blob/bad37174135d8150655786555f195bd402cbd46e/src/pages/api/analyzeSentiment.js),
 while I was at SNCF Connect.
 
 **In the first 60 messages, “How do they feel?” finds 33 of the 60 people who need help. “Who needs help now?” finds all 60.**
@@ -57,7 +54,7 @@ before the answer is shown. It rebuilds the idea behind the Accor newsletter fro
 
 `TypeScript` `Claude API` `MCP` `React` `Evals`
 
-## 4. The case is closed. Is the problem fixed?
+## 4. The case is closed. Is it fixed?
 
 [![Closed is not fixed: 100 squares, 94 closed on time, and a question mark for the residents' answer](https://raw.githubusercontent.com/stephane-boulanger/closed-is-not-fixed/main/docs/share.png)](https://stephane-boulanger.github.io/closed-is-not-fixed/)
 
@@ -72,10 +69,9 @@ rule for 193.** [Guess first, then see](https://stephane-boulanger.github.io/clo
 
 ## How I work
 
-- **Evals first.** The rules of a test are written before it is scored, and each README gives the limits.
-- **Agents build, I decide.** AI agents wrote the code of these four projects. I set the scope, the rules and the budget.
+- **Who does what.** AI agents wrote the code of these four projects. I set the scope, the rules and the budget.
   [How one of them was built](https://github.com/stephane-boulanger/guest-feedback-insights/blob/main/docs/how-it-was-built.md)
-- **Code checks what code can check.** Doubtful cases go to a person.
+- **Checks.** Code checks what code can check. Doubtful cases go to a person.
 
 ## Also here
 
