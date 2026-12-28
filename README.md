@@ -83,10 +83,9 @@ rule for 193.** [Guess first, then see](https://stephane-boulanger.github.io/clo
 - **2022 · [Todo React App](https://github.com/stephane-boulanger/todo-react-app)**: type
   `Call the bank tomorrow !high #admin` and the task gets its date, its priority and its tag, with no AI and no server.
   [Demo](https://stephane-boulanger.github.io/todo-react-app/)
-- **2025 · [Medical Insurance Analysis](https://github.com/stephane-boulanger/medical-insurance-analysis)**: what drives the
-  bill? A Python pipeline, two models against a simple baseline, and a
-  [dashboard](https://medical-insurance-charges-explorer.streamlit.app) (if it is asleep, one click wakes it). Started in a
-  two-day team hackathon.
+- **2025 · [The Itemized Bill](https://github.com/stephane-boulanger/medical-insurance-analysis)**: describe a person, and a
+  receipt shows what each detail adds to their medical bill. Python, scikit-learn, and a model that runs in the browser. Started
+  in a two-day team hackathon. [Demo](https://stephane-boulanger.github.io/medical-insurance-analysis/)
 
 **Training:** full-stack development, Le Reacteur, 2022. Gen AI & Machine Learning, PST&B / Developers Institute, 2025.
 
