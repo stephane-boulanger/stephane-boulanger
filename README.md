@@ -3,7 +3,7 @@
 <p>
 <picture>
   <source media="(max-width: 640px), (min-width: 768px) and (max-width: 1011px)" srcset="assets/line-mobile.svg">
-  <img src="assets/line.svg" width="100%" alt="My line: CX since 2014, code since 2022, AI since 2023. The three lines join and lead to four projects.">
+  <img src="assets/line.svg" width="100%" alt="My line: CX since 2014, code since 2022, AI since 2023. The three lines join and lead to three projects.">
 </picture>
 </p>
 
@@ -12,10 +12,10 @@
 | **AI agents** | One tests a survey in a real browser: 25 planted bugs, 25 found. Another answers a hotel manager, and code checks its evidence. |
 | **Evals** | I set the pass mark before the score: 39 of 39 urgent reviews found, against 21 with keyword rules. |
 | **Choosing the model** | Claude found all 60 urgent messages. With 100 labelled examples, a free classifier found 56. |
-| **From idea to live demo** | Four demos you can play with, in TypeScript, React and Python, built with AI coding agents. |
+| **From idea to live demo** | Three demos you can play with, in TypeScript, React and Python, built with AI coding agents. |
 | **CX** | Surveys at AXA Banque and SNCF Connect, SQL and Power BI dashboards at Verisure, a move to Qualtrics and an automated insights newsletter at Accor Digital (2024–2025). |
 
-The first three projects use fictional data, the last one real public data.
+All three projects use fictional data.
 
 ## 1. Is this survey ready to go out?
 
@@ -56,22 +56,9 @@ before the answer is shown. It rebuilds the idea behind the Accor newsletter fro
 
 `TypeScript` `Claude API` `MCP` `React` `Evals`
 
-## 4. The case is closed. Is it fixed?
-
-[![Closed is not fixed: 100 squares, 94 closed on time, and a question mark for the residents' answer](https://raw.githubusercontent.com/stephane-boulanger/closed-is-not-fixed/main/docs/share.png)](https://stephane-boulanger.github.io/closed-is-not-fixed/)
-
-**[Closed Is Not Fixed](https://github.com/stephane-boulanger/closed-is-not-fixed)** compares what a city closed with what
-25,104 residents answered. Then it tests who can predict an unhappy resident: a simple rule, machine learning, or AI that
-answers in the resident's place. It also makes a call list from your own file.
-
-**76% of the requests were closed on time, but residents say 31% were not fixed. The AI was right for 154 of 240 people, a simple
-rule for 193.** [Guess first, then see](https://stephane-boulanger.github.io/closed-is-not-fixed/)
-
-`Python` `scikit-learn` `Claude` `Real public data`
-
 ## How I work
 
-- **Who does what.** AI agents wrote the code of these four projects. I set the scope, the rules and the budget.
+- **Who does what.** AI agents wrote the code of these three projects. I set the scope, the rules and the budget.
   [How one of them was built](https://github.com/stephane-boulanger/guest-feedback-insights/blob/main/docs/how-it-was-built.md)
 - **Checks.** Code checks what code can check. Doubtful cases go to a person.
 

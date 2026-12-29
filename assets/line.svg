@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 520" role="img" aria-label="CX since 2014, code since 2022, AI since 2023: three lines that join and lead to four projects" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-<title>CX since 2014, code since 2022, AI since 2023: three lines that join and lead to four projects</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 520" role="img" aria-label="CX since 2014, code since 2022, AI since 2023: three lines that join and lead to three projects" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>CX since 2014, code since 2022, AI since 2023: three lines that join and lead to three projects</title>
 <style>
 .draw{stroke-dasharray:var(--l);animation:draw 1s cubic-bezier(.45,.05,.35,1) both}
 .in{animation:in .5s ease-out both}
@@ -46,22 +46,18 @@
 <text x="887" y="304" font-size="26" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:3.5s">2025</text>
 <text x="873" y="406" font-size="20" font-weight="400" fill="#B9C2E0" class="in" style="animation-delay:3.5s">Gen AI and</text>
 <text x="873" y="432" font-size="20" font-weight="400" fill="#B9C2E0" class="in" style="animation-delay:3.5s">ML bootcamp</text>
-<path d="M1010,344 C1080,344 1052,218 1112,218" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:200;animation-delay:4.1s;animation-duration:0.5s"/>
-<circle cx="1112" cy="218" r="12" fill="#FFD166" class="pop" style="animation-delay:4.449999999999999s"/>
-<text x="1136" y="213" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.449999999999999s">Is this survey</text>
-<text x="1136" y="239" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.449999999999999s">ready to go out?</text>
-<path d="M1010,344 C1080,344 1052,302 1112,302" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:200;animation-delay:4.3s;animation-duration:0.5s"/>
-<circle cx="1112" cy="302" r="12" fill="#FFA640" class="pop" style="animation-delay:4.6499999999999995s"/>
-<text x="1136" y="297" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.6499999999999995s">300 messages.</text>
-<text x="1136" y="323" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.6499999999999995s">Who needs help?</text>
-<path d="M1010,344 C1080,344 1052,386 1112,386" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:200;animation-delay:4.5s;animation-duration:0.5s"/>
-<circle cx="1112" cy="386" r="12" fill="#7DB4FF" class="pop" style="animation-delay:4.85s"/>
-<text x="1136" y="381" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.85s">Why are guests</text>
-<text x="1136" y="407" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.85s">complaining?</text>
-<path d="M1010,344 C1080,344 1052,470 1112,470" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:200;animation-delay:4.699999999999999s;animation-duration:0.5s"/>
-<circle cx="1112" cy="470" r="12" fill="#FF8A66" class="pop" style="animation-delay:5.049999999999999s"/>
-<text x="1136" y="465" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:5.049999999999999s">The case is closed.</text>
-<text x="1136" y="491" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:5.049999999999999s">Is it fixed?</text>
+<path d="M1010,344 C1080,344 1052,246 1112,246" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:200;animation-delay:4.1s;animation-duration:0.5s"/>
+<circle cx="1112" cy="246" r="12" fill="#FFD166" class="pop" style="animation-delay:4.449999999999999s"/>
+<text x="1136" y="241" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.449999999999999s">Is this survey</text>
+<text x="1136" y="267" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.449999999999999s">ready to go out?</text>
+<path d="M1010,344 C1080,344 1052,344 1112,344" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:200;animation-delay:4.3s;animation-duration:0.5s"/>
+<circle cx="1112" cy="344" r="12" fill="#FFA640" class="pop" style="animation-delay:4.6499999999999995s"/>
+<text x="1136" y="339" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.6499999999999995s">300 messages.</text>
+<text x="1136" y="365" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.6499999999999995s">Who needs help?</text>
+<path d="M1010,344 C1080,344 1052,442 1112,442" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" class="draw" style="--l:200;animation-delay:4.5s;animation-duration:0.5s"/>
+<circle cx="1112" cy="442" r="12" fill="#7DB4FF" class="pop" style="animation-delay:4.85s"/>
+<text x="1136" y="437" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.85s">Why are guests</text>
+<text x="1136" y="463" font-size="21" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.85s">complaining?</text>
 <rect x="995.0" y="315.0" width="30" height="58" rx="15.0" fill="#0B1026" stroke="#FFFFFF" stroke-width="5" class="pop" style="animation-delay:4.0s"/>
 <text x="974" y="304" font-size="26" font-weight="700" fill="#FFFFFF" class="in" style="animation-delay:4.0s">Now</text>
 <g class="train"><rect x="-17" y="-8" width="34" height="16" rx="6" fill="#FFFFFF"/><rect x="-10" y="-3.5" width="8" height="7" rx="2" fill="#0B1026"/><rect x="2" y="-3.5" width="8" height="7" rx="2" fill="#0B1026"/></g>
