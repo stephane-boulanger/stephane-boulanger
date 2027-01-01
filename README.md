@@ -9,7 +9,7 @@
 
 | What I do | Where you can see it |
 |---|---|
-| **AI agents** | One tests a survey in a real browser: 25 planted bugs, 25 found. Another answers a hotel manager, and code checks its evidence. |
+| **AI agents** | One tests a bank's survey, corrects its bugs and tests it again: 4 planted, 4 corrected. Another answers a hotel manager, and code checks its evidence. |
 | **Evals** | I set the pass mark before the score: 39 of 39 urgent reviews found, against 21 with keyword rules. |
 | **Choosing the model** | Claude found all 60 urgent messages. With 100 labelled examples, a free classifier found 56. |
 | **From idea to live demo** | Three demos you can play with, in TypeScript, React and Python, built with AI coding agents. |
@@ -19,13 +19,14 @@ All three projects use fictional data.
 
 ## 1. Is this survey ready to go out?
 
-[![Find the bug before the agent does: a game with 23 surveys](https://raw.githubusercontent.com/stephane-boulanger/survey-test-agent/main/public/social.png)](https://stephane-boulanger.github.io/survey-test-agent/)
+[![Survey Test Agent: an agent finds a bug in a bank's survey, corrects it and runs the same test again](https://raw.githubusercontent.com/stephane-boulanger/survey-test-agent/main/public/social.png)](https://stephane-boulanger.github.io/survey-test-agent/)
 
-**[Survey Test Agent](https://github.com/stephane-boulanger/survey-test-agent)** takes a survey in a real browser and writes a
-failing test for each bug it finds. Code runs every test again before anyone reads the report.
+**[Survey Test Agent](https://github.com/stephane-boulanger/survey-test-agent)** takes a fictional bank's survey in LimeSurvey,
+like a customer would. For each bug, it writes a test that fails and proposes a correction. Code applies it, then runs the same
+test again. The idea comes from the customer surveys I automated at AXA Banque.
 
-**25 bugs planted, 25 found, no false alarm with Claude Sonnet 5.6.**
-[Find the bug before the agent does](https://stephane-boulanger.github.io/survey-test-agent/)
+**4 bugs planted, 4 found, 4 corrected, no false alarm, for four cents with Claude Haiku 5.5.**
+[Watch the whole story](https://stephane-boulanger.github.io/survey-test-agent/)
 
 `TypeScript` `Claude API` `Playwright` `Evals`
 
