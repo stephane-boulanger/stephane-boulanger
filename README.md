@@ -23,7 +23,7 @@ All three projects use fictional data.
 
 **[Survey Test Agent](https://github.com/stephane-boulanger/survey-test-agent)** takes a fictional bank's survey in LimeSurvey,
 like a customer would. For each bug, it writes a test that fails and proposes a correction. Code applies it, then runs the same
-test again. The idea comes from the customer surveys I automated at AXA Banque.
+test again.
 
 **4 bugs planted, 4 found, 4 corrected, no false alarm, for four cents with Claude Haiku 5.5.**
 [Watch the whole story](https://stephane-boulanger.github.io/survey-test-agent/)
