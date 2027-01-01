@@ -64,6 +64,8 @@ before the answer is shown. It rebuilds the idea behind the Accor newsletter fro
 
 ## Also here
 
+- **2027 · [Demo Check](https://github.com/stephane-boulanger/demo-check)**: a skill for coding agents. It tries a web page
+  like a first visitor, in Chrome and Safari engines, on a phone and a laptop, and says what to fix before you share it.
 - **2022 · [Grocery Delivery App](https://github.com/stephane-boulanger/grocery-delivery-app)**: a shop whose cart follows the
   stock, in React and strict TypeScript. Started the year of my coding bootcamp.
   [Demo](https://stephane-boulanger.github.io/grocery-delivery-app/)
